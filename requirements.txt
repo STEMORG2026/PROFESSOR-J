@@ -30,7 +30,7 @@ qdrant-client>=1.20.0
 
 # Document Processing / PDF
 pymupdf>=2.2
-paddleocr>=3.7.0
+paddleocr>=3.8.0
 
 # Voice (Phase 8)
 faster-whisper>=1.0.0
