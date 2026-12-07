@@ -55,7 +55,7 @@ faster-whisper==1.2.1
 piper-tts==1.9.0
 openai>=3.63.0
 # Local inference
-ollama>=0.6.3
+ollama>=0.6.5
 
 # Dev / verification
 pytest==9.2.0
