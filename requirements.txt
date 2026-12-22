@@ -15,7 +15,7 @@ opentelemetry-sdk==1.46.2
 opentelemetry-exporter-otlp-proto-http==1.46.2
 
 # MCP (Model Context Protocol)
-mcp>=2.3.0,<3.0.0
+mcp>=2.4.0,<3.0.0
 mcp-agent==0.2.6
 
 # Phase 1: Domain + LHS Adapter
