@@ -29,7 +29,7 @@ chromadb>=1.5.9
 qdrant-client>=1.21.0
 
 # Document Processing / PDF
-pymupdf>=2.2
+pymupdf>=2.3
 paddleocr>=3.8.0
 
 # Voice (Phase 8)
